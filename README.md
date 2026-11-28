@@ -29,6 +29,6 @@ Proyecto web básico desarrollado en HTML para aprender a usar Git. Incluye un m
 
 ## Mejoras implementadas
 
-1. **Menú de navegación:** Enlaces internos para saltar directamente a cada sección de la página.
-2. **Horario de exámenes:** Estructura organizada por días y horas de cada examen de cada asignatura de ASIR.
-3. **Bloques visuales de las partes de Git:** Cuatro cajas centradas y con colores representativos (marrón para el directorio de trabajo, amarillo para el área de preparación, azul para el repositorio local y gris para el repositorio remoto).
+1. **Menú de navegación:** enlaces internos para saltar directamente a cada sección de la página.
+2. **Horario de exámenes:** estructura organizada por días y horas de cada examen de cada asignatura de ASIR.
+3. **Bloques visuales de las partes de Git:** cuatro cajas centradas y con colores representativos (marrón para el directorio de trabajo, amarillo para el área de preparación, azul para el repositorio local y gris para el repositorio remoto).
