@@ -1,3 +1,10 @@
+# Ignorar carpeta de visual studio code
 .vscode/
+
+# Ignorar archivos temporales y de registro
 *.tmp
 *.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
